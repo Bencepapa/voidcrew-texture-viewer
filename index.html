@@ -12,6 +12,14 @@
   #maps figure { margin: 0; background: #000b; text-align: center; font-size: 12px; }
   #maps img { display: block; width: 96px; height: 96px; object-fit: contain; image-rendering: pixelated; cursor: zoom-in; }
   #maps figure.big img { width: 384px; height: 384px; }
+  #paint { position: fixed; top: 0; right: 0; bottom: 0; width: 524px; padding: 8px; background: #1a1a1a; overflow: auto; }
+  #paint[hidden] { display: none; }
+  #paint > div { margin-bottom: 6px; }
+  #paint fieldset { border: 1px solid #555; margin: 0 0 6px; }
+  #paint fieldset b { display: inline-block; width: 80px; }
+  #paint button { margin-right: 4px; }
+  #paintholder { max-height: 500px; overflow: auto; }
+  #paintcanvas { image-rendering: pixelated; cursor: crosshair; touch-action: none; }
 </style>
 </head>
 <body>
