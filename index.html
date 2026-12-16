@@ -7,6 +7,11 @@
   body { margin: 0; overflow: hidden; background: #111; color: #eee; font: 14px sans-serif; }
   #panel { position: fixed; top: 0; left: 0; right: 0; padding: 8px; background: #000b; }
   canvas { display: block; }
+  label { white-space: nowrap; }
+  #maps { position: fixed; left: 0; bottom: 0; display: flex; align-items: flex-end; gap: 6px; padding: 6px; }
+  #maps figure { margin: 0; background: #000b; text-align: center; font-size: 12px; }
+  #maps img { display: block; width: 96px; height: 96px; object-fit: contain; image-rendering: pixelated; cursor: zoom-in; }
+  #maps figure.big img { width: 384px; height: 384px; }
 </style>
 </head>
 <body>
