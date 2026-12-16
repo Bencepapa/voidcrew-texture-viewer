@@ -16,8 +16,13 @@
   #paint[hidden] { display: none; }
   #paint > div { margin-bottom: 6px; }
   #paint fieldset { border: 1px solid #555; margin: 0 0 6px; }
-  #paint fieldset b { display: inline-block; width: 80px; }
-  #paint button { margin-right: 4px; }
+  .icon { display: inline-block; width: 20px; height: 20px; vertical-align: middle; margin: 0 4px; }
+  .icon svg { width: 100%; height: 100%; }
+  button:has(.icon), label.toggle { background: #2a2a2a; color: #eee; border: 1px solid #555; border-radius: 4px; padding: 3px; margin-right: 4px; vertical-align: middle; cursor: pointer; }
+  button[aria-pressed="true"], label.toggle:has(:checked) { background: #1f6f5c; border-color: #4fd6b4; }
+  label.toggle { display: inline-block; }
+  label.toggle input { position: absolute; opacity: 0; width: 0; height: 0; }
+  #paint input[type=range] { vertical-align: middle; }
   #paintholder { max-height: 500px; overflow: auto; }
   #paintcanvas { image-rendering: pixelated; cursor: crosshair; touch-action: none; }
 </style>
